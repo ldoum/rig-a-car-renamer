@@ -5,4 +5,5 @@ Took an hour to make. Got tired of renaming meshes manually.
 
 This add-on can make a good addition to Jeanyan3D's rigacar add-on version 7.1
 
-![Example](bandicam 2025-12-11 14-36-59-287.mp4)
+https://github.com/user-attachments/assets/08a93c4b-7c36-4495-9c50-97e66172bc28
+
